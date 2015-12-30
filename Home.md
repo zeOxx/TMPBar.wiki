@@ -12,3 +12,6 @@ First version, yay!
 - Displays gold and bag space (used/max)
 - Hides the 'bar' if the main UI is toggled (ie the inventory, mail etc)
 - Color coding on the bag space
+
+##### 0.2 30/12/2015
+- Added bank bag display
