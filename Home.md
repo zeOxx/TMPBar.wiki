@@ -1,8 +1,10 @@
+#Why
+I'm using this as practice to get better at lua. I was also annoyed that you had to go into a menu to see your damn gold and bagspace, so I decided to do something about it without resorting to downloading an existing addon.
+
 #Planned additions
 - Ability to choose between the four corners of the screen
 - More stuff displayed (like bank space, bank gold, XP etc), and toggle-able
 - Settings for the stuff above
-- Custom ranges for bag space color coding  
 
 (Check the issues page for stuff that might be missing from this list)
 
@@ -15,3 +17,9 @@ First version, yay!
 
 ##### 0.2 - 30/12/2015
 - Added bank bag display
+
+##### 0.3 - 06/01/2016
+- Added settings menu
+ - Ability to hide/show bank bag
+ - Ability to change color on inventory bag (normal, warning, full)
+ - Ability to change range on when warning color is applied (5, 10, 15, 20)
