@@ -3,8 +3,7 @@ I'm using this as practice to get better at lua. I was also annoyed that you had
 
 #Planned additions
 - Ability to choose between the four corners of the screen
-- More stuff displayed (like bank space, bank gold, XP etc), and toggle-able
-- Settings for the stuff above
+- More things to display (time etc)
 
 (Check the issues page for stuff that might be missing from this list)
 
