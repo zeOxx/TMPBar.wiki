@@ -8,7 +8,7 @@ I'm using this as practice to get better at lua. I was also annoyed that you had
 (Check the issues page for stuff that might be missing from this list)
 
 # Change log
-##### 0.1 - 29/12/2015
+#### 0.1 - 29/12/2015
 First version, yay!
 - Displays gold and bag space (used/max)
 - Hides the 'bar' if the main UI is toggled (ie the inventory, mail etc)
