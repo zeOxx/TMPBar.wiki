@@ -1,12 +1,6 @@
 # Why
 I'm using this as practice to get better at lua. I was also annoyed that you had to go into a menu to see your damn gold and bagspace, so I decided to do something about it without resorting to downloading an existing addon.
 
-# Planned additions
-- Ability to choose between the four corners of the screen
-- More things to display (time etc)
-
-(Check the issues page for stuff that might be missing from this list)
-
 # Change log
 #### 0.1 - 29/12/2015
 First version, yay!
