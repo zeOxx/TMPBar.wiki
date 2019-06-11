@@ -27,3 +27,9 @@ First version, yay!
 - Now works with the latest version of the game
 - Updated libs
 - Updated settings _slightly_
+
+#### 1.0 - 11/06/2019
+- Added ability to unlock the bar, allowing users to put it where ever they want to Changed setting menu
+- Added ability to reset the bars position
+- Added an 'always show' toggle
+- Fixed a bug where popping the color picker would immediately change the color of the bagtext
