@@ -27,3 +27,11 @@ First version, yay!
 - Added ability to reset the bars position
 - Added an 'always show' toggle
 - Fixed a bug where popping the color picker would immediately change the color of the bagtext
+
+#### 1.01 - 27/02/2023
+- Removed LibAddonMenu from repo
+- Updated API version
+
+#### 1.02 - 28/02/2023
+- Added ability to show percentage alongside current/max for bags and bank
+- Gold is now listed first
